@@ -1,0 +1,48 @@
+{
+  "train": {
+    "source": "https://raw.githubusercontent.com/Murcha1990/MLDS_ML_2022/main/Hometasks/HT1/cars_train.csv",
+    "retrieved_date": "2026-12-02",
+    "sha256": "628d171f252baae02554f86e593570477c4e3c8785c43b12bedd7a8cb020118c",
+    "rows": 6999,
+    "columns": [
+      "name",
+      "year",
+      "selling_price",
+      "km_driven",
+      "fuel",
+      "seller_type",
+      "transmission",
+      "owner",
+      "mileage",
+      "engine",
+      "max_power",
+      "torque",
+      "seats"
+    ],
+    "year_min": 1983,
+    "year_max": 2020
+  },
+  "test": {
+    "source": "https://raw.githubusercontent.com/Murcha1990/MLDS_ML_2022/main/Hometasks/HT1/cars_test.csv",
+    "retrieved_date": "2026-12-02",
+    "sha256": "bdeb1c15efa08cb3375b7b7b9566dd2d07a01aec1e1f93eea53c8bda9cba354f",
+    "rows": 1000,
+    "columns": [
+      "name",
+      "year",
+      "selling_price",
+      "km_driven",
+      "fuel",
+      "seller_type",
+      "transmission",
+      "owner",
+      "mileage",
+      "engine",
+      "max_power",
+      "torque",
+      "seats"
+    ],
+    "year_min": 1995,
+    "year_max": 2020
+  }
+}

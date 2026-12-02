@@ -1,0 +1,263 @@
+feature,coefficient
+num__year,0.27584243020470495
+num__km_driven,0.02913591685246217
+num__mileage,0.01198567267291583
+num__engine,0.10920967157710612
+num__max_power,0.07332272554648832
+num__torque,-0.00750030261987622
+num__max_torque_rpm,0.011012847764212139
+num__age,-0.27584243020465643
+num__age_squared,0.11656528834731912
+num__power_per_litre,0.08672451864052472
+num__km_per_year,-0.05218604730116053
+cat__name_Audi,0.4569649002007473
+cat__name_BMW,0.6355479380024397
+cat__name_Chevrolet,-0.41643671185957226
+cat__name_Daewoo,-0.1792952871448669
+cat__name_Datsun,-0.45801487497807347
+cat__name_Fiat,-0.4191511482847564
+cat__name_Force,-0.0569230846696822
+cat__name_Ford,-0.23226299558197244
+cat__name_Honda,-0.11740731243952977
+cat__name_Hyundai,-0.2449881985190729
+cat__name_Isuzu,0.0980136867044128
+cat__name_Jaguar,0.3463323994493873
+cat__name_Jeep,0.22292345677938202
+cat__name_Kia,-0.04323980296979313
+cat__name_Land,0.39975604234274315
+cat__name_Lexus,0.3190462517062822
+cat__name_MG,0.08811770324135383
+cat__name_Mahindra,-0.12767258922288893
+cat__name_Maruti,-0.2754066453293371
+cat__name_Mercedes-Benz,0.6322119095969878
+cat__name_Mitsubishi,0.10420067833608247
+cat__name_Nissan,-0.15820188151316764
+cat__name_Peugeot,-0.22573868127080268
+cat__name_Renault,-0.15958453542674306
+cat__name_Skoda,-0.15300825304960436
+cat__name_Tata,-0.4680330913765414
+cat__name_Toyota,0.17350578172438347
+cat__name_Volkswagen,-0.041883998218042964
+cat__name_Volvo,0.5215404618300287
+cat__fuel_Diesel,0.1471223185448906
+cat__fuel_LPG,0.10710308336700793
+cat__fuel_Petrol,-0.05076886845661009
+cat__seller_type_Individual,-0.03431371429765318
+cat__seller_type_Trustmark Dealer,-0.010090515073222141
+cat__transmission_Manual,-0.08898217477664151
+cat__owner_Fourth & Above Owner,-0.1453952714506901
+cat__owner_Second Owner,-0.06737302351693081
+cat__owner_Test Drive Car,0.45412132346893685
+cat__owner_Third Owner,-0.09932933990712214
+cat__seats_4.0,-0.03884986617595466
+cat__seats_5.0,0.05938278096466369
+cat__seats_6.0,-0.003612000395156085
+cat__seats_7.0,0.12911181181493234
+cat__seats_8.0,0.09944658598565738
+cat__seats_9.0,0.05364847008443803
+cat__seats_10.0,-0.017897607536457374
+cat__seats_14.0,0.02741264173420962
+cat__model_name_Ambassador Classic,0.10578552210183867
+cat__model_name_Ambassador Grand,-0.049483720625238016
+cat__model_name_Audi A3,0.11389703793045025
+cat__model_name_Audi A4,0.002542431849603189
+cat__model_name_Audi A6,0.2364581624227888
+cat__model_name_Audi Q3,0.009475344900085097
+cat__model_name_Audi Q5,0.1094389828812675
+cat__model_name_Audi Q7,-0.014847059782870813
+cat__model_name_BMW 3,-0.1571604941488258
+cat__model_name_BMW 5,0.09986421535421298
+cat__model_name_BMW 6,0.25760008462289297
+cat__model_name_BMW 7,-0.123910592846106
+cat__model_name_BMW X1,-0.09031776008353629
+cat__model_name_BMW X3,0.05156284100578729
+cat__model_name_BMW X4,0.2720274809382912
+cat__model_name_BMW X6,0.2758490103606725
+cat__model_name_BMW X7,0.05003315279470598
+cat__model_name_Chevrolet Aveo,-0.3338964755389034
+cat__model_name_Chevrolet Beat,-0.36989690157913735
+cat__model_name_Chevrolet Captiva,0.10448222657984929
+cat__model_name_Chevrolet Cruze,-0.007806179842759848
+cat__model_name_Chevrolet Enjoy,0.07066901900453955
+cat__model_name_Chevrolet Optra,0.05340253510490209
+cat__model_name_Chevrolet Sail,-0.11394413120589675
+cat__model_name_Chevrolet Spark,-0.39671740687450197
+cat__model_name_Chevrolet Tavera,0.41709177252809415
+cat__model_name_Chevrolet Trailblazer,0.16017882997438898
+cat__model_name_Daewoo Matiz,-0.17929528714486834
+cat__model_name_Datsun GO,-0.09370893403360904
+cat__model_name_Datsun RediGO,-0.36430594094204505
+cat__model_name_Fiat Avventura,0.019852683283981546
+cat__model_name_Fiat Grande,0.037167398764282315
+cat__model_name_Fiat Linea,-0.046398418227934245
+cat__model_name_Fiat Palio,-0.2703816050558286
+cat__model_name_Fiat Punto,-0.15939120704901819
+cat__model_name_Force Gurkha,0.0016564761318004918
+cat__model_name_Force One,-0.05857956080149005
+cat__model_name_Ford Aspire,-0.04816660537163859
+cat__model_name_Ford Classic,-0.06561156146259746
+cat__model_name_Ford EcoSport,0.16221072462811237
+cat__model_name_Ford Ecosport,0.07952420707728582
+cat__model_name_Ford Endeavour,0.35172704881606076
+cat__model_name_Ford Fiesta,-0.04445302057964344
+cat__model_name_Ford Figo,-0.18628078141513948
+cat__model_name_Ford Freestyle,-0.12805557372699167
+cat__model_name_Ford Fusion,-0.3310279973912195
+cat__model_name_Ford Ikon,-0.022129436157291193
+cat__model_name_Honda Accord,-0.12656004898385953
+cat__model_name_Honda Amaze,-0.21192609641694976
+cat__model_name_Honda BR-V,0.016035432203117147
+cat__model_name_Honda BRV,0.12138383150279844
+cat__model_name_Honda Brio,-0.23156658736907978
+cat__model_name_Honda CR-V,0.2517177372681844
+cat__model_name_Honda City,0.09170640061689005
+cat__model_name_Honda Civic,-0.004034869784783075
+cat__model_name_Honda Jazz,-0.059250759385748655
+cat__model_name_Honda Mobilio,-0.05052991074377152
+cat__model_name_Honda WR-V,0.08561755865021643
+cat__model_name_Hyundai Accent,-0.32818579719556457
+cat__model_name_Hyundai Creta,0.3864388865505138
+cat__model_name_Hyundai EON,-0.32473166022089567
+cat__model_name_Hyundai Elantra,0.11472529719209261
+cat__model_name_Hyundai Elite,0.04983512968481311
+cat__model_name_Hyundai Getz,-0.3822849971948416
+cat__model_name_Hyundai Grand,-0.05002476410875917
+cat__model_name_Hyundai Santa,0.26914401297176904
+cat__model_name_Hyundai Santro,-0.2792916469789061
+cat__model_name_Hyundai Sonata,-0.12597547720836366
+cat__model_name_Hyundai Tucson,0.32658733617255475
+cat__model_name_Hyundai Venue,0.0028517515783396392
+cat__model_name_Hyundai Verna,0.05793734880314563
+cat__model_name_Hyundai Xcent,-0.03267020649891388
+cat__model_name_Hyundai i10,-0.07414248697538066
+cat__model_name_Hyundai i20,0.14479907491361035
+cat__model_name_Isuzu D-Max,0.08640770887011999
+cat__model_name_Isuzu MU,-0.08338309092220264
+cat__model_name_Isuzu MUX,0.09498906875647006
+cat__model_name_Jaguar XE,0.09872006946411566
+cat__model_name_Jaguar XF,0.2476123299853902
+cat__model_name_Jeep Compass,-0.011138293980495755
+cat__model_name_Jeep Wrangler,0.23406175075933866
+cat__model_name_Kia Seltos,-0.04323980296979292
+cat__model_name_Land Rover,0.39975604234274204
+cat__model_name_Lexus ES,0.3190462517062817
+cat__model_name_MG Hector,0.0881177032413531
+cat__model_name_Mahindra Bolero,0.07579361448862838
+cat__model_name_Mahindra Ingenio,-0.048238589081726506
+cat__model_name_Mahindra Jeep,0.49665514697649027
+cat__model_name_Mahindra KUV,-0.2692083669939094
+cat__model_name_Mahindra Logan,-0.18329509429821816
+cat__model_name_Mahindra Marazzo,0.004208433705013181
+cat__model_name_Mahindra Marshal,0.06326851868212244
+cat__model_name_Mahindra NuvoSport,-0.10804773175712552
+cat__model_name_Mahindra Quanto,-0.41614701813854255
+cat__model_name_Mahindra Renault,-0.2333156053830657
+cat__model_name_Mahindra Scorpio,0.13233500992939648
+cat__model_name_Mahindra Ssangyong,0.0607423259003646
+cat__model_name_Mahindra Supro,-0.21727605580177042
+cat__model_name_Mahindra TUV,-0.09548067412592197
+cat__model_name_Mahindra Thar,0.08212264205005644
+cat__model_name_Mahindra Verito,-0.2585192765819601
+cat__model_name_Mahindra Willys,0.8639015777066456
+cat__model_name_Mahindra XUV300,0.07814546244162612
+cat__model_name_Mahindra XUV500,0.17138249134454472
+cat__model_name_Mahindra Xylo,-0.3266994002900934
+cat__model_name_Maruti 800,-0.24655178351974705
+cat__model_name_Maruti A-Star,-0.03810049210673933
+cat__model_name_Maruti Alto,-0.2040085877309494
+cat__model_name_Maruti Baleno,0.11413333906961609
+cat__model_name_Maruti Celerio,-0.0932793963893994
+cat__model_name_Maruti Ciaz,0.24569887194347836
+cat__model_name_Maruti Dzire,-0.06903014053365593
+cat__model_name_Maruti Eeco,-0.18219696252254727
+cat__model_name_Maruti Ertiga,0.2812535016408083
+cat__model_name_Maruti Esteem,-0.2706790897640763
+cat__model_name_Maruti Estilo,-0.18063787495491054
+cat__model_name_Maruti Gypsy,0.5066464325591106
+cat__model_name_Maruti Ignis,-0.11315926843978509
+cat__model_name_Maruti Omni,-0.3067740996846655
+cat__model_name_Maruti Ritz,-0.10433186007468648
+cat__model_name_Maruti S-Cross,0.24184064515887152
+cat__model_name_Maruti S-Presso,-0.17153824052767794
+cat__model_name_Maruti SX4,0.03323319214469599
+cat__model_name_Maruti Swift,0.14643353436662435
+cat__model_name_Maruti Vitara,0.21875777456417814
+cat__model_name_Maruti Wagon,-0.12612163408994084
+cat__model_name_Maruti XL6,0.24738164646483524
+cat__model_name_Maruti Zen,-0.2043761529084649
+cat__model_name_Mercedes-Benz B,0.07451902038099203
+cat__model_name_Mercedes-Benz CLA,-0.040141855565713924
+cat__model_name_Mercedes-Benz E-Class,0.03540790784073571
+cat__model_name_Mercedes-Benz GL-Class,0.22636022907612738
+cat__model_name_Mercedes-Benz GLA,0.053535436540001535
+cat__model_name_Mercedes-Benz GLC,0.06372176868889727
+cat__model_name_Mercedes-Benz M-Class,0.18396607551862648
+cat__model_name_Mercedes-Benz New,-0.18859651193531035
+cat__model_name_Mercedes-Benz S-Class,0.22343983905485812
+cat__model_name_Mitsubishi Lancer,-0.07226459192305158
+cat__model_name_Mitsubishi Pajero,0.1764652702592251
+cat__model_name_Nissan Kicks,0.08230679904933154
+cat__model_name_Nissan Micra,-0.20188249026890243
+cat__model_name_Nissan Sunny,-0.10634786336707903
+cat__model_name_Nissan Teana,-0.05758060840772275
+cat__model_name_Nissan Terrano,0.12530228147998482
+cat__model_name_Peugeot 309,-0.2257386812708023
+cat__model_name_Renault Captur,0.1635491539077078
+cat__model_name_Renault Duster,0.05661178490623799
+cat__model_name_Renault Fluence,0.1278423730470942
+cat__model_name_Renault KWID,-0.46837021063453266
+cat__model_name_Renault Koleos,0.19790878308728496
+cat__model_name_Renault Lodgy,0.053329501783242035
+cat__model_name_Renault Pulse,-0.1646865564763817
+cat__model_name_Renault Scala,-0.011290564148758073
+cat__model_name_Renault Triber,-0.11447880090232236
+cat__model_name_Skoda Fabia,-0.29121213591479367
+cat__model_name_Skoda Laura,-0.17761559190002124
+cat__model_name_Skoda Octavia,0.07825433507035098
+cat__model_name_Skoda Rapid,-0.03829713155069533
+cat__model_name_Skoda Superb,0.13658085567200703
+cat__model_name_Skoda Yeti,0.13928141557316925
+cat__model_name_Tata Aria,0.055283071217542654
+cat__model_name_Tata Bolt,0.033428693622359604
+cat__model_name_Tata Estate,-0.010936210479930623
+cat__model_name_Tata Harrier,0.4365215103989528
+cat__model_name_Tata Hexa,0.40610596908653024
+cat__model_name_Tata Indica,-0.38183699153614026
+cat__model_name_Tata Indigo,-0.16093248067159657
+cat__model_name_Tata Manza,-0.12720818685894725
+cat__model_name_Tata Nano,-0.7724251037068134
+cat__model_name_Tata New,-0.04432359715978487
+cat__model_name_Tata Nexon,0.2490320331479059
+cat__model_name_Tata Safari,0.05144879732920896
+cat__model_name_Tata Spacio,-0.17807972475684716
+cat__model_name_Tata Sumo,-0.012896658157208713
+cat__model_name_Tata Tiago,-0.0679007893569591
+cat__model_name_Tata Tigor,0.08999766009560384
+cat__model_name_Tata Venture,-0.19434282958699356
+cat__model_name_Tata Winger,0.02741264173420983
+cat__model_name_Tata Xenon,0.08745512574724025
+cat__model_name_Tata Zest,0.046163978535741494
+cat__model_name_Toyota Camry,0.10829467907883228
+cat__model_name_Toyota Corolla,-0.14280624505723927
+cat__model_name_Toyota Etios,-0.28791987989573187
+cat__model_name_Toyota Fortuner,0.3397841107781263
+cat__model_name_Toyota Glanza,-0.2708895966973133
+cat__model_name_Toyota Innova,0.1815540968804723
+cat__model_name_Toyota Land,0.5135674582676582
+cat__model_name_Toyota Platinum,-0.13308182245260375
+cat__model_name_Toyota Premio,-0.052146264191105886
+cat__model_name_Toyota Qualis,-0.04091298192489957
+cat__model_name_Toyota Yaris,-0.041937773060166904
+cat__model_name_Volkswagen Ameo,-0.3175762963907827
+cat__model_name_Volkswagen CrossPolo,-0.2520982219373387
+cat__model_name_Volkswagen GTI,-0.1660819994118241
+cat__model_name_Volkswagen Jetta,0.043566032176056785
+cat__model_name_Volkswagen Multivan,0.8979984172563935
+cat__model_name_Volkswagen Passat,0.1115496051074522
+cat__model_name_Volkswagen Polo,-0.16780572585820017
+cat__model_name_Volkswagen Vento,-0.1914358091599228
+cat__model_name_Volvo S60,0.07590605453358397
+cat__model_name_Volvo S90,0.2396826919317337
+cat__model_name_Volvo V40,-0.023621977010942107
+cat__model_name_Volvo XC40,0.06739928608575521
+cat__model_name_Volvo XC90,0.1621744062893765

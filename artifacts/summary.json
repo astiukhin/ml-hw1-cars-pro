@@ -1,0 +1,38 @@
+{
+  "selected_model": "Ridge engineered log",
+  "selected_cv_r2": 0.9070809784072826,
+  "selected_params": {
+    "regressor__model__alpha": 1
+  },
+  "train_shape_raw": [
+    6999,
+    13
+  ],
+  "test_shape_raw": [
+    1000,
+    13
+  ],
+  "train_shape_clean": [
+    5840,
+    13
+  ],
+  "duplicates_features": 1159,
+  "duplicates_full_train": 985,
+  "duplicates_full_test": 62,
+  "year_min": 1983,
+  "year_max": 2020,
+  "test_overlap_rows": 213,
+  "test_nonoverlap_r2": 0.8735837706173015,
+  "test_nonoverlap_mse": 23714317869.302856,
+  "least_correlated": "('year', 'engine')",
+  "least_correlation": 0.00281899537820299,
+  "most_correlated": "('engine', 'max_power')",
+  "most_correlation": 0.6811168062913215,
+  "year_km_correlation": -0.36896578600117047,
+  "largest_coefficient_numeric": "max_power",
+  "cv_candidates": {
+    "Ridge categories": 0.7306463078138812,
+    "Ridge engineered": 0.8156661945745298,
+    "Ridge engineered log": 0.9070809784072826
+  }
+}
